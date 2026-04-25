@@ -1,38 +1,11 @@
+
 .App {
-  text-align: center;
+  /* leave space for navbar */
+  max-width: 100%;    /* 🔥 prevents content overflow */
+  overflow-x: hidden; /* 🔥 hides horizontal scrollbar */
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* push content below navbar */
+.page-content {
+  padding-top: 30px; /* must be > navbar height (50px) */
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+/* Container to center content and control width */

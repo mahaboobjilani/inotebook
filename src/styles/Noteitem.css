@@ -1,0 +1,54 @@
+.cards-row {
+  display: flex;              /* place items in a row */
+  flex-wrap: wrap;            /* allow wrapping on small screens */
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;    /* center the cards */
+}
+
+.card-head {
+  background: #f0e8e8;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  flex: 1 1 calc(33.33% - 40px);  /* 3 items per row */
+  max-width: 300px;               /* limit max size */
+  transition: transform 0.2s ease-in-out;
+}
+
+.card-head:hover {
+  transform: translateY(-5px);
+}
+
+.title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.description {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.tag {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #007bff;
+}
+.card-head i {
+  margin-right: 110px; /* adds space between icons */
+  cursor: pointer;    /* makes them clickable */
+  font-size: 18px;    /* optional: adjust icon size */
+}
+.note-alert {
+  background-color: #f44336; /* red */
+  color: white;
+  padding: 10px 16px;
+  margin: 10px 20px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: bold;
+}

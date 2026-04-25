@@ -1,0 +1,110 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between; /* <-- this pushes left and right to edges */
+  align-items: center;
+  background: #1e1e2f;
+  padding: 0.5rem 1rem;
+  height: 50px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+/* Left side: logo + nav links */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 2rem; 
+}
+
+/* Right side buttons */
+.nav-right {
+  display: flex;
+  gap: 12px; /* space between buttons */
+}
+
+/* Buttons styling */
+.nav-right .btn {
+  background-color: #3b82f6;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.nav-right .btn:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px);
+}
+
+
+/* group logo + links */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 2rem;   /* space between logo and links */
+}
+
+.navtitle {
+  color: #ffffff;
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;   /* spacing between Home & About */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #dfd7d7;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s ease-in-out;
+  white-space: nowrap;
+}
+
+.nav-links a:hover {
+  color: #61dafb;
+}
+.nav-links .nav-link.active {
+  color: white;   /* Highlight color (React blue) */
+  font-weight: bold;
+  
+}
+.nav-right {
+  display: flex;
+  gap: 12px; /* space between buttons */
+}
+
+.nav-right .btn {
+  background-color: #3b82f6;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.nav-right .btn:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px);
+}
